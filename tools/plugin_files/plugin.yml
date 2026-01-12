@@ -1,0 +1,6 @@
+main: project.Tutorial  
+version: 1.0.0-SNAPSHOT  
+name: tutorial-proj  
+author: mycoolname  
+api-version: 1.21  
+description: this is a cool plugin!
